@@ -1,5 +1,5 @@
 {
-  "name": "my-turborepo",
+  "name": "playground-turborepo",
   "private": true,
   "scripts": {
     "build": "turbo run build",
